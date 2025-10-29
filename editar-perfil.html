@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil do Usuário</title>
+    <link rel="stylesheet" href="editar-perfil.css">
+</head>
+<body>
+    <header class="header-profile">
+        <a href="perfil-cliente.html" class="back-arrow" aria-label="Voltar">←</a>
+        <a href="#" class="save-button" style="font-size: 25px;">Salvar</a>
+    </header>
+
+    <main class="profile-main">
+            <img src="luiza.png" alt="Foto de Perfil" class="foto-perfil">
+
+        <section class="profile-info">
+            <label for="name">Nome</label>
+            <input type="text" id="name" value="Luiza Nunes">
+
+            <label for="email">E-mail</label>
+            <input type="email" id="email" value="luizzzanunes48@gmail.com">
+
+            <label for="area-procura" class="area-procura-label">Área Procura:</label>
+            <input type="checkbox" id="area-procura-toggle" class="area-procura-toggle" hidden>
+            <label for="area-procura-toggle" class="area-procura-button">+</label>
+            
+            <nav class="area-procura-menu">
+                <form class="search-bar">
+                    <input type="search" placeholder="Pesquisar" aria-label="Pesquisar áreas">
+                </form>
+                <ul>
+                    <li>Organização de Eventos <span class="plus-icon">+</span></li>
+                    <li>Gastronomia <span class="plus-icon">+</span></li>
+                    <li>Tecnologia <span class="plus-icon">+</span></li>
+                    <li>Artesanato <span class="plus-icon">+</span></li>
+                    <li>Moda <span class="plus-icon">+</span></li>
+                </ul>
+            </nav>
+            
+            <label for="region">Região/Cidade</label>
+            <input type="text" id="region" value="São Paulo">
+        </section>
+    </main>
+</body>
+</html>
